@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "profile",
+      "description": "Profile picture of Chalamalla Dhanush Reddy",
+      "imageUrl": "https://picsum.photos/seed/profile/400/400",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "cert1",
+      "description": "Certification for Responsive Web Design",
+      "imageUrl": "https://picsum.photos/seed/cert1/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert2",
+      "description": "Certification for JavaScript Algorithms",
+      "imageUrl": "https://picsum.photos/seed/cert2/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert3",
+      "description": "Certification for Cloud Engineering",
+      "imageUrl": "https://picsum.photos/seed/cert3/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert4",
+      "description": "Certification for Project Management",
+      "imageUrl": "https://picsum.photos/seed/cert4/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "feed1",
+      "description": "AI generated image of abstract code",
+      "imageUrl": "https://picsum.photos/seed/feed1/500/500",
+      "imageHint": "abstract code"
+    },
+    {
+      "id": "feed2",
+      "description": "AI generated image of a futuristic circuit board",
+      "imageUrl": "https://picsum.photos/seed/feed2/500/500",
+      "imageHint": "circuit board"
+    },
+    {
+      "id": "feed3",
+      "description": "AI generated image of data visualization",
+      "imageUrl": "https://picsum.photos/seed/feed3/500/500",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "feed4",
+      "description": "AI generated image of a neural network",
+      "imageUrl": "https://picsum.photos/seed/feed4/500/500",
+      "imageHint": "neural network"
+    },
+    {
+      "id": "feed5",
+      "description": "AI generated image of a satellite in orbit",
+      "imageUrl": "https://picsum.photos/seed/feed5/500/500",
+      "imageHint": "satellite orbit"
+    },
+    {
+      "id": "feed6",
+      "description": "AI generated image of a modern server room",
+      "imageUrl": "https://picsum.photos/seed/feed6/500/500",
+      "imageHint": "server room"
+    }
+  ]
 }
