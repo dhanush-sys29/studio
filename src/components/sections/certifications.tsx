@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/carousel";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
-const certificationIds = ["cert1", "cert2", "cert3", "cert4"];
+const certificationIds = ["cert1", "cert2", "cert3", "cert4", "cert5", "cert6"];
 
 export default function Certifications() {
   const certificationImages = PlaceHolderImages.filter((img) =>

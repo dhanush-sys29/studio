@@ -2,9 +2,15 @@ import { Briefcase } from "lucide-react";
 
 const experienceData = [
   {
+    role: "Machine Learning Engineer (Intern)",
+    company: "AI Innovations Ltd.",
+    period: "Spring 2024",
+    description: "Developed and deployed machine learning models for predictive analytics. Worked with TensorFlow and PyTorch to build and train neural networks, and contributed to the development of a recommendation engine.",
+  },
+  {
     role: "Frontend Development Intern",
     company: "Tech Solutions Inc.",
-    period: "Summer 2024",
+    period: "Summer 2023",
     description: "Developed and maintained user interfaces for client-facing web applications using React and TypeScript. Collaborated with designers and back-end developers to implement new features and improve application performance.",
   },
   {

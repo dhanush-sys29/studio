@@ -31,6 +31,18 @@
       "imageHint": "certificate document"
     },
     {
+      "id": "cert5",
+      "description": "Machine Learning Specialization",
+      "imageUrl": "https://picsum.photos/seed/cert5/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert6",
+      "description": "Deep Learning Specialization",
+      "imageUrl": "https://picsum.photos/seed/cert6/600/400",
+      "imageHint": "certificate document"
+    },
+    {
       "id": "feed1",
       "description": "AI generated image of abstract code",
       "imageUrl": "https://picsum.photos/seed/feed1/500/500",
