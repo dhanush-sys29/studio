@@ -43,6 +43,60 @@
       "imageHint": "certificate document"
     },
     {
+      "id": "cert7",
+      "description": "Data Science Professional Certificate",
+      "imageUrl": "https://picsum.photos/seed/cert7/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert8",
+      "description": "AI For Everyone",
+      "imageUrl": "https://picsum.photos/seed/cert8/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert9",
+      "description": "Certified ScrumMaster (CSM)",
+      "imageUrl": "https://picsum.photos/seed/cert9/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert10",
+      "description": "Cybersecurity Specialization",
+      "imageUrl": "https://picsum.photos/seed/cert10/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert11",
+      "description": "Full-Stack Web Development",
+      "imageUrl": "https://picsum.photos/seed/cert11/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert12",
+      "description": "Google IT Automation with Python",
+      "imageUrl": "https://picsum.photos/seed/cert12/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert13",
+      "description": "Natural Language Processing Specialization",
+      "imageUrl": "https://picsum.photos/seed/cert13/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert14",
+      "description": "DevOps on AWS Specialization",
+      "imageUrl": "https://picsum.photos/seed/cert14/600/400",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert15",
+      "description": "TensorFlow Developer Certificate",
+      "imageUrl": "https://picsum.photos/seed/cert15/600/400",
+      "imageHint": "certificate document"
+    },
+    {
       "id": "feed1",
       "description": "AI generated image of abstract code",
       "imageUrl": "https://picsum.photos/seed/feed1/500/500",

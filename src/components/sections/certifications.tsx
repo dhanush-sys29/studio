@@ -5,7 +5,7 @@ import { Award } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
-const certificationIds = ["cert1", "cert2", "cert3", "cert4", "cert5", "cert6"];
+const certificationIds = ["cert1", "cert2", "cert3", "cert4", "cert5", "cert6", "cert7", "cert8", "cert9", "cert10", "cert11", "cert12", "cert13", "cert14", "cert15"];
 
 export default function Certifications() {
   const certificationImages = PlaceHolderImages.filter((img) =>
