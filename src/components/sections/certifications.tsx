@@ -3,13 +3,6 @@
 import Image from "next/image";
 import { Award } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const certificationIds = ["cert1", "cert2", "cert3", "cert4", "cert5", "cert6"];
@@ -31,42 +24,28 @@ export default function Certifications() {
           </div>
         </div>
 
-        <Carousel
-          opts={{
-            align: "start",
-            loop: true,
-          }}
-          className="w-full max-w-4xl mx-auto"
-        >
-          <CarouselContent>
-            {certificationImages.map((cert) => (
-              <CarouselItem key={cert.id} className="md:basis-1/2 lg:basis-1/2">
-                <div className="p-1">
-                  <Card className="overflow-hidden">
-                    <CardContent className="flex flex-col items-center justify-center p-0">
-                      <Image
-                        src={cert.imageUrl}
-                        alt={cert.description}
-                        width={600}
-                        height={400}
-                        className="aspect-[3/2] w-full object-cover"
-                        data-ai-hint={cert.imageHint}
-                      />
-                      <div className="p-4 bg-background w-full">
-                         <div className="flex items-center gap-2">
-                           <Award className="h-5 w-5 text-primary"/>
-                           <p className="font-semibold">{cert.description}</p>
-                         </div>
-                      </div>
-                    </CardContent>
-                  </Card>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          {certificationImages.map((cert) => (
+            <Card key={cert.id} className="overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+              <CardContent className="flex flex-col items-center justify-center p-0">
+                <Image
+                  src={cert.imageUrl}
+                  alt={cert.description}
+                  width={600}
+                  height={400}
+                  className="aspect-[3/2] w-full object-cover"
+                  data-ai-hint={cert.imageHint}
+                />
+                <div className="p-4 bg-background w-full">
+                  <div className="flex items-center gap-2">
+                    <Award className="h-5 w-5 text-primary"/>
+                    <p className="font-semibold">{cert.description}</p>
+                  </div>
                 </div>
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
       </div>
     </section>
   );
